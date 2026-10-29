@@ -1,1 +1,5 @@
 .env
+node_modules/
+notes.txt
+car-photos/
+notes.txt
