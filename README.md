@@ -31,18 +31,12 @@ Van
 * Azure Custom Vision
 * .env
 
-## Getting Started
-
-To get a local copy, follow the steps below.
 
 ### Prerequisites
 
 * Node.js
 * Azure Custom Vision
 
-### Installation
-
-Watch youtube.
 
 ## Contact
 
